@@ -22,7 +22,7 @@ export default function Nav() {
           ))}
         </nav>
         <a
-          href={`/${profile.resumeFile}`}
+          href={`/portfolio/${profile.resumeFile}`}
           className="nav__cta"
           target="_blank"
           rel="noreferrer"
